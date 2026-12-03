@@ -58,7 +58,7 @@ ecbuild_bundle( PROJECT ioda      GIT "https://github.com/JCSDA/ioda.git"       
 option(ENABLE_UFO_DATA "Obtain ufo test data from ufo-data repository (vs tarball)" ON)
 ecbuild_bundle( PROJECT ufo-data  GIT "https://github.com/JCSDA-internal/ufo-data.git"    TAG 50f81ff )
 #ecbuild_bundle( PROJECT ufo       GIT "https://github.com/JCSDA/ufo.git"                  TAG 9f6495c )
-ecbuild_bundle( PROJECT ufo       GIT "https://github.com/PACE-DAAQ/ufo.git"               TAG 6cabf8f )
+ecbuild_bundle( PROJECT ufo       GIT "https://github.com/PACE-DAAQ/ufo.git"               TAG 1a4f834 )
 
 
 # Find external ESMF for mpas-model (optional)
